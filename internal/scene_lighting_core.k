@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_lighting_core;
 
 import std;
 

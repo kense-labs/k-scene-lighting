@@ -1,7 +1,7 @@
 namespace scene_lighting;
 
 import std;
-import .internal.core;
+import .internal.scene_lighting_core;
 
 struct LightCluster {
     ok:            bool = false,
@@ -29,7 +29,7 @@ fn collect_lights(dists: const i64[:], radius: i64, max_lights: i64) -> LightClu
         }
         if dists[i] <= radius && active < max_lights {
             active += 1;
-            energy += core::atten_milli(dists[i], radius);
+            energy += scene_lighting_core::atten_milli(dists[i], radius);
         }
     }
     return LightCluster { ok: true, rc: 0, active_lights: active, total_energy: energy };
