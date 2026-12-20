@@ -1,0 +1,8 @@
+namespace core;
+
+import std;
+
+fn atten_milli(dist: i64, radius: i64) -> i64 {
+    let rem = radius - dist;
+    return (rem * 1000) / radius;
+}

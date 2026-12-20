@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 场景光源裁剪与能量聚合器，按光源有效半径筛选可见光源、受限于最大活动光源预算并累加反平方衰减照度。",
+  "domain": "光源距离数组、有效半径与最大预算(0..4)共 24 组光源管理验证。",
+  "mutant": [
+    "        if dists[i] <= radius && active < max_lights {",
+    "        if dists[i] < radius && active < max_lights {"
+  ]
+}
