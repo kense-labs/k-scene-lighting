@@ -1,6 +1,6 @@
 # k-scene-lighting
 
-K1496 · 光源管理 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1496 · 光源管理 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 场景光源裁剪与能量聚合器，按光源有效半径筛选可见光源、受限于最大活动光源预算并累加反平方衰减照度。
 
@@ -11,7 +11,7 @@ K1496 · 光源管理 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_lighting;`：
 
 ```sh
-k add kense-labs/k-scene-lighting --version "^0.1.0"
+k add kense-labs/k-scene-lighting --version "^0.1.1"
 k lock
 k audit
 ```
