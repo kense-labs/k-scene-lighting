@@ -10,14 +10,14 @@ struct LightCluster {
     total_energy:  i64  = 0,
 }
 
-fn lighting_diagnostic(rc: i64) -> const u8[:] {
+inline fn lighting_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_light_radius_or_budget"; }
     if rc == 2 { return "negative_light_distance"; }
     return "unknown_error";
 }
 
-fn collect_lights(dists: const i64[:], radius: i64, max_lights: i64) -> LightCluster {
+inline fn collect_lights(dists: const i64[:], radius: i64, max_lights: i64) -> LightCluster {
     if radius <= 0 || max_lights <= 0 || max_lights > 16 {
         return LightCluster { ok: false, rc: 1, .. };
     }
